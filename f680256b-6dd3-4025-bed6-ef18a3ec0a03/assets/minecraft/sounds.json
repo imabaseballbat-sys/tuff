@@ -1,0 +1,20 @@
+{
+  "customdisc.hide_ambient": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "custom/hide_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "customdisc.hide_ambint": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "custom/hide_ambint",
+        "stream": true
+      }
+    ]
+  }
+}
